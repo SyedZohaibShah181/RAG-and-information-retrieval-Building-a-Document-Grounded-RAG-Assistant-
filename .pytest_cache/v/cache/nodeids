@@ -1,0 +1,7 @@
+[
+  "test_permission.py::test_cache_key_differs_by_scope",
+  "test_permission.py::test_cache_key_ignores_spacing_and_case",
+  "test_permission.py::test_staff_can_read_it",
+  "test_permission.py::test_student_cannot_retrieve_staff_file",
+  "test_permission.py::test_student_gets_abstention_for_staff_only_answer"
+]
