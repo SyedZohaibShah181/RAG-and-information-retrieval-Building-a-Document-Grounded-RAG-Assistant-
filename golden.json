@@ -1,0 +1,244 @@
+[
+  {
+    "id": "q01",
+    "question": "How many input tokens does the send-everything approach need per question?",
+    "pages": [
+      [
+        "day1.pdf",
+        4
+      ]
+    ],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "Which value of k is commonly used in Reciprocal Rank Fusion?",
+    "pages": [
+      [
+        "day2.pdf",
+        3
+      ]
+    ],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "Why is a cross-encoder reranker only used on a shortlist?",
+    "pages": [
+      [
+        "day2.pdf",
+        6
+      ]
+    ],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "What must the cache key include in a multi-user RAG system?",
+    "pages": [
+      [
+        "day4.pdf",
+        2
+      ]
+    ],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "What are the exponential backoff waits for retries?",
+    "pages": [
+      [
+        "day4.pdf",
+        2
+      ]
+    ],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "What is the difference between faithfulness and answer relevance?",
+    "pages": [
+      [
+        "day3.pdf",
+        8
+      ]
+    ],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "Which metric rewards graded relevance and position in the ranking?",
+    "pages": [
+      [
+        "day3.pdf",
+        7
+      ]
+    ],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "How do I calculate the maximum number of chunks that fit in the context window?",
+    "pages": [
+      [
+        "day3.pdf",
+        2
+      ]
+    ],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "Which retriever finds an exact error code like E4021?",
+    "pages": [
+      [
+        "day2.pdf",
+        4
+      ],
+      [
+        "day2.pdf",
+        9
+      ]
+    ],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "A PDF was edited this morning and users still get the old answer. What do I redo?",
+    "pages": [
+      [
+        "day1.pdf",
+        6
+      ]
+    ],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "What is the parking fee at the Lahore office?",
+    "pages": [],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "How much does Azure AI Search cost per month?",
+    "pages": [],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "How many golden questions does the capstone project require?",
+    "pages": [],
+    "scope": [
+      "student"
+    ],
+    "note": "answer exists in day5.pdf but students may not see it"
+  },
+  {
+    "id": "q14",
+    "question": "What are the two approximate nearest neighbour index ideas shown for vector search?",
+    "pages": [
+      [
+        "day2.pdf",
+        3
+      ]
+    ],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "What should you do if users complain the bot says I don't know too often?",
+    "pages": [
+      [
+        "day3.pdf",
+        3
+      ]
+    ],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "How do you prevent one customer from seeing another customer's data?",
+    "pages": [
+      [
+        "day4.pdf",
+        3
+      ]
+    ],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "What should you use instead of RAG to calculate total overtime paid last year?",
+    "pages": [
+      [
+        "day4.pdf",
+        5
+      ]
+    ],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "What is the guaranteed SLA uptime percentage for the RAG API?",
+    "pages": [],
+    "scope": [
+      "student"
+    ]
+  },
+  {
+    "id": "q19",
+    "question": "What three things does the index store for each chunk?",
+    "pages": [
+      [
+        "day1.pdf",
+        5
+      ]
+    ],
+    "scope": [
+      "student"
+    ],
+    "note": "bonus 20-question capstone set"
+  },
+  {
+    "id": "q20",
+    "question": "What is the retry limit and rate-limit quota per minute for the embedding API?",
+    "pages": [],
+    "scope": [
+      "student"
+    ],
+    "note": "bonus plausible-but-unanswerable question not in the slides"
+  }
+]
